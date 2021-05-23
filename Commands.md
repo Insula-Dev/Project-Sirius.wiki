@@ -1,12 +1,12 @@
 # Commands
 
 ## Add Role
-Allows roles to be added to the roles embed
+Allows roles to be added to the roles embed<br>
 `!add role Parameters: name=[enter name] emoji=[name of emoji]`
 `Example: !add role name=Meme Lord,emoji=pog`
 
 ## Set Rules
-Sets rules for the server
+Sets rules for the server<br>
 `!set rules Parameters: title=[enter title] description=[enter desciption] rules=[rules, seperated by full stops] thumbnail=[link to an image]`
 `Example: !set rules thumbnail=https://url...,title=My Rules,description=This is a description,rules=Don't blink. Don't even blink. Blink and you're dead.Don't turn your back and don't turn away. And don't blink.`
 
