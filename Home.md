@@ -1,10 +1,10 @@
 Welcome to the Project-Sirius wiki!
 
 ## Permission Levels (to be implemented):
-\n1: Everyone can access
-\n2: Limited access for moderators and low level staff
-\n3: Full access for admins
-\n4: Private access for bot developers
+<br>: Everyone can access
+<br>: Limited access for moderators and low level staff
+<br>: Full access for admins
+<br>4: Private access for bot developers
 
 ## Commands:
 L2: !rules
