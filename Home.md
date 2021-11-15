@@ -9,11 +9,15 @@
 <br>3: Developer access
 
 ## Commands:
-<br>(L1) !get rank
+<br>(L1) !level
+<br>(L1) !embed
+<br>(L1) !help
 <br>(L2) !rules
 <br>(L2) !roles
+<br>(L2) !poll
 <br>(L2) !stats
-
+<br>(L3) !locate
+<br>(L3) !kill
 
 ## Deprecated ideas
 <br>2: Limited access for moderators and low level staff
