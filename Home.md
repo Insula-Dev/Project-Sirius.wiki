@@ -19,6 +19,9 @@
 <br>(L3) !locate
 <br>(L3) !kill
 
+## Slash Commands:
+<br>(L1) confess
+
 ## Deprecated ideas
 <br>2: Limited access for moderators and low level staff
 <br>3: Full access for admins
